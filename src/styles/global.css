@@ -3,6 +3,14 @@
 /* Keystatic's config isn't markup; keep words like "table" from becoming CSS. */
 @source not "../../keystatic.config.ts";
 
+body {
+font-family: 'Sentient', serif;
+}
+
+.heading {
+	font-family: 'Outfit', sans-serif;
+}
+
 /* Tailwind's reset zeroes paragraph margins; bring back the browser default
    so multi-paragraph bios get space between paragraphs. Utilities such as
    mt-2 still override this. */
@@ -34,3 +42,5 @@
 		@apply text-blue-600 underline;
 	}
 }
+
+
