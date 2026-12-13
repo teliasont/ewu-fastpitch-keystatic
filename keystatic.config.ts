@@ -50,7 +50,7 @@ export default config({
 			label: 'Players',
 			slugField: 'title',
 			path: 'src/content/players/*',
-			// format: { contentField: 'bio' },
+			format: { contentField: 'bio' },
 			columns: ['title', 'jerseyNum', 'position', 'year', 'hometown'],
 			schema: {
 				title: fields.slug({ name: { label: 'Name' } }),
