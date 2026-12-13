@@ -10,6 +10,10 @@ const pioneers = defineCollection({
 		intro: z.string(),
 		image: z.string(),
 		homepage: z.string().url(),
+		jerseyNum: z.string(),
+		position: z.string(),
+		year: z.string(),
+		hometown: z.string()
 	}),
 });
 
