@@ -14,30 +14,18 @@ const players = await getSortedPlayers();
 <BaseLayout title="Page Not Found">
 	<div class="max-w-5xl mx-auto p-6">
 		
-		<h1 class="text-4xl font-bold text-center mb-16">404: Helpful Web Pages</h1>
-
-		<div class="grid gap-6 sm:grid-cols-2">
-			<article class="bg-white rounded-lg shadow p-4">
-				<h2 class="text-xl font-semibold">Not Found</h2>
+		<h1 class="heading mx-auto text-9xl w-fit uppercase mb-8 text-center font-extrabold text-white bg-red-700 p-4">404</h1>
+			<article class="bg-white border-red-700 border-4 w-2xl mx-auto shadow p-4">
+				<h2 class="heading uppercase text-xl font-semibold">Not Found</h2>
 				<p class="mt-2 text-sm">
 					The requested URL <code class="break-all" data-missing-path>/this-page</code> was not found on this server.
 				</p>
 			</article>
 
-			<article class="bg-white rounded-lg shadow p-4">
-				<h2 class="text-xl font-semibold">Did you know?</h2>
-				<p class="mt-2 text-sm">
-					"404" is an HTTP status code. HTTP is the protocol Tim Berners-Lee designed at CERN so
-					browsers and servers could talk to each other. Codes in the 400s mean something was
-					wrong with the request, and 404 means the server couldn't find what was asked for.
-				</p>
-			</article>
-		</div>
-
 
 
 		<p class="mt-8 text-center">
-			<a class="text-blue-600 underline" href="/">Back to {SITE_TITLE}</a>
+			<a class="text-red-600 underline" href="/">Back to {SITE_TITLE}</a>
 		</p>
 	</div>
 </BaseLayout>
