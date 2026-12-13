@@ -7,7 +7,7 @@ export default config({
 	storage: import.meta.env.DEV ? { kind: 'local' } : { kind: 'cloud' },
 	cloud: {
 		// TODO: replace with your Keystatic Cloud "team/project" slug
-		project: 'TEAM/PROJECT',
+		project: 'ewu-fastpitch/ewu-fastpitch',
 	},
 
 	collections: {
@@ -44,6 +44,29 @@ export default config({
 						codeBlock: false,
 					},
 				}),
+			},
+		}),
+		players: collection({
+			label: 'Players',
+			slugField: 'title',
+			path: 'src/content/players/*',
+			columns: ['title', 'jerseyNum', 'position', 'year'],
+			schema: {
+				title: fields.slug({ name: { label: 'Name' } }),
+				image: fields.image({
+					label: 'Photo',
+					directory: 'public/images/players',
+					publicPath: '/images/players/',
+					validation: { isRequired: true },
+				}),
+				jerseyNum: fields.number({
+					label: 'Jersey Number',
+					step: 1,
+					validation: { isRequired: true },
+				}),
+				position: fields.text({ label: 'Position', validation: { isRequired: true } }),
+				year: fields.text({ label: 'Year', validation: { isRequired: true } }),
+				hometown: fields.text({ label: 'Hometown', validation: { isRequired: true } }),
 			},
 		}),
 	},
