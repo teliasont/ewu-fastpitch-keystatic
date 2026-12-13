@@ -20,7 +20,7 @@ const players = await getSortedPlayers();
 			{players.map(({ id, data }) => (
 				<PersonCard
 					name={data.title}
-					image={data.image.replace(/^\//, '')}
+					image={data.image}
                     jerseyNum={data.jerseyNum}
                     position={data.position}
                     year={data.year}

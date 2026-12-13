@@ -50,7 +50,8 @@ export default config({
 			label: 'Players',
 			slugField: 'title',
 			path: 'src/content/players/*',
-			columns: ['title', 'jerseyNum', 'position', 'year'],
+			// format: { contentField: 'bio' },
+			columns: ['title', 'jerseyNum', 'position', 'year', 'hometown'],
 			schema: {
 				title: fields.slug({ name: { label: 'Name' } }),
 				image: fields.image({
@@ -67,6 +68,7 @@ export default config({
 				position: fields.text({ label: 'Position', validation: { isRequired: true } }),
 				year: fields.text({ label: 'Year', validation: { isRequired: true } }),
 				hometown: fields.text({ label: 'Hometown', validation: { isRequired: true } }),
+				bio: fields.markdoc({ label: 'Optional Player Bio' }),
 			},
 		}),
 	},
