@@ -10,11 +10,21 @@ const pioneers = defineCollection({
 		intro: z.string(),
 		image: z.string(),
 		homepage: z.string().url(),
-		jerseyNum: z.string(),
+	}),
+});
+
+const players = defineCollection({
+	loader: glob({ pattern: '*.mdoc', base: './src/content/players' }),
+	schema: z.object({
+		title: z.string(),
+		image: z.string(),
+		jerseyNum: z.number(),
 		position: z.string(),
 		year: z.string(),
 		hometown: z.string()
 	}),
 });
 
-export const collections = { pioneers };
+
+export const collections = { pioneers, players };
+
