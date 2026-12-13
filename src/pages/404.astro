@@ -1,10 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PersonCard from '../components/PersonCard.astro';
-import { getSortedPioneers } from '../lib/pioneers';
+import {getSortedPlayers} from '../lib/players'
 import { SITE_TITLE } from '../consts';
 
-const pioneers = await getSortedPioneers();
+const players = await getSortedPlayers();
 ---
 
 <!--
@@ -34,21 +34,10 @@ const pioneers = await getSortedPioneers();
 			</article>
 		</div>
 
-		<h2 class="mt-12 mb-8 text-2xl font-bold text-center">Looking for a pioneer?</h2>
 
-		<div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-			{pioneers.map(({ id, data }) => (
-				<PersonCard
-					name={data.title}
-					image={`/${data.image.replace(/^\//, '')}`}
-					intro={data.intro}
-					href={`/pioneers/${id}.html`}
-				/>
-			))}
-		</div>
 
 		<p class="mt-8 text-center">
-			<a class="text-blue-600 underline" href="/">Back to all {SITE_TITLE}</a>
+			<a class="text-blue-600 underline" href="/">Back to {SITE_TITLE}</a>
 		</p>
 	</div>
 </BaseLayout>

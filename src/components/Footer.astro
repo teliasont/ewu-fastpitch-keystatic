@@ -2,6 +2,19 @@
 import { SITE_TITLE } from '../consts';
 ---
 
-<footer class="text-center">
-	<p>&copy; {new Date().getFullYear()} {SITE_TITLE}</p>
+<footer id="contact" class="flex flex-row justify-between text-left text-white bg-red-700 p-16 w-full">
+	<div>
+		<p class="heading mb-1 text-xl font-semibold">Follow Fastpitch</p>
+		<p class="mt-0 mb-0"><a href="#">Instagram</a></p>
+		<p class="mt-0 mb-0"><a href="#">Facebook</a></p>
+		<p class="mt-0 mb-0"><a href="#">EagleSync</a></p>
+		<p class="mt-0 mb-0"><a href="#">The NCSA</a></p>
+	</div>
+	<div>
+		<p class="heading mb-1 text-xl font-semibold">EWU Club Sports</p>
+		<p class="mt-0 mb-0"><a href="#">Website</a></p>
+		<p class="mt-0 mb-0">201 University Recreation Center, <br> Cheney, WA 99004</p>
+	</div>
+
+	<p class="heading text-xl font-semibold">&copy; {new Date().getFullYear()} {SITE_TITLE}</p>
 </footer>
