@@ -1,10 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PersonCard from '../components/PersonCard.astro';
-import { getSortedPioneers } from '../lib/pioneers';
+import {getSortedPlayers} from '../lib/players'
 import { SITE_TITLE } from '../consts';
 
-const pioneers = await getSortedPioneers();
+const players = await getSortedPlayers();
 ---
 
 <BaseLayout title={SITE_TITLE}>
@@ -19,12 +19,14 @@ const pioneers = await getSortedPioneers();
 		
 
 		<div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-			{pioneers.map(({ id, data }) => (
+			{players.map(({ id, data }) => (
 				<PersonCard
 					name={data.title}
 					image={data.image.replace(/^\//, '')}
-					intro={data.intro}
-					href={`pioneers/${id}.html`}
+                    jerseyNum={data.jerseyNum}
+                    position={data.position}
+                    year={data.year}
+                    hometown={data.hometown}
 				/>
 			))}
 		</div>

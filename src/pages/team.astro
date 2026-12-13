@@ -1,11 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PersonCard from '../components/PersonCard.astro';
-import { getSortedPioneers } from '../lib/pioneers';
 import {getSortedPlayers} from '../lib/players'
 import { SITE_TITLE } from '../consts';
 
-const pioneers = await getSortedPioneers();
 const players = await getSortedPlayers();
 ---
 
