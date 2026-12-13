@@ -10,14 +10,14 @@ const players = await getSortedPlayers();
 ---
 
 <BaseLayout title={SITE_TITLE}>
+	<h1 class="heading text-4xl uppercase mb-8 text-center font-extrabold text-white bg-red-700 p-4 w-screen place-content-center">Meet the Team</h1>
 	<div class="max-w-5xl mx-auto p-6">
         	<p class="mb-8 text-center underline italic">
 			<a href="/index.html">
 			Home
 		</a>
 	</p>
-		<h1 class="text-4xl font-bold mb-8 text-center">{SITE_TITLE}</h1>
-
+	
 		<div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 			{players.map(({ id, data }) => (
 				<PersonCard

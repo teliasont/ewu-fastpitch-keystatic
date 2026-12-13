@@ -5,7 +5,7 @@ const { name, image, jerseyNum, position, year, hometown } = Astro.props;
 <article class="bg-white shadow overflow-hidden">
 	<img class="w-full aspect-[3/4] object-cover object-top" src={image} alt={name} />
 
-	<h2 class="heading text-2xl font-extrabold text-white bg-red-700 p-4 w-full">{name} #{jerseyNum}</h2>
+	<h2 class="heading mt-2 text-2xl font-extrabold text-white bg-red-700 p-4 w-full">{name} #{jerseyNum}</h2>
 	<div class="p-4 border-red-700 border-4 font-semibold">
 		
 		<p class="my-0 p-0 text-lg">{position} | {year}</p>
