@@ -8,32 +8,24 @@ const players = await getSortedPlayers();
 ---
 
 <BaseLayout title={SITE_TITLE}>
-	<div class="max-w-5xl mx-auto p-6">
-		<p class="mb-8 text-center underline italic">
-			<a href="/team.html">
-			Team
-		</a>
-	</p>
-	<p class="mb-8 text-center underline italic">
-			<a href="/404.html">
-			404 page
-		</a>
-	</p>
-		
-		<h1 class="text-4xl font-bold mb-8 text-center">{SITE_TITLE}</h1>
-		
+	<img src="images/celebration-1.jpg" class="w-xl mx-auto my-4">
+		<h1 class="heading text-6xl uppercase mb-8 text-center font-extrabold text-white bg-red-700 p-4 w-fit mx-auto">{SITE_TITLE}</h1>
 
-		<div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-			{players.map(({ id, data }) => (
-				<PersonCard
-					name={data.title}
-					image={data.image.replace(/^\//, '')}
-                    jerseyNum={data.jerseyNum}
-                    position={data.position}
-                    year={data.year}
-                    hometown={data.hometown}
-				/>
-			))}
-		</div>
+	<div class="grid gap-x-6 gap-y-18 sm:grid-cols-2 my-12 w-3xl mx-auto">
+		<img src="images/selfie-1.jpg" class="aspect-[1/1] object-cover object-center size-sm">
+		<article>
+			<p>
+				<span class="font-bold">EWU Fastpitch Softball</span> is a competitive club that offers student-athletes the chance to continue their softball careers in a competitive and supportive environment. As a member of the National Collegiate Softball Association (NCSA) Pacific North Conference, we compete against strong programs across the region while focusing on player development, team culture, and academic success.
+			</p>
+			<p>Practices are typically 2-3 times a week for 2 hours each. We have indoor and outdoor spaces available for use depending on weather.</p>
+		</article>
+
+		<article>
+			<p>
+				Our club isn’t just about the game; it’s about the people. You’ll join a tight-knit community of athletes who support and motivate each other both in and out of the game. You’ll forge lasting friendships and create unforgettable memories with your teammates. So whether you’re a seasoned athlete or just starting, there’s a place on our team for you to improve your skills.
+			</p>
+		</article>
+		<img src="images/bed-races.jpg" class="aspect-[3/2] object-cover object-bottom size-md">
+	
 	</div>
 </BaseLayout>
