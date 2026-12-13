@@ -7,6 +7,19 @@ body {
 font-family: 'Sentient', serif;
 }
 
+a {
+	transition: color 150ms ease-in-out;
+}
+
+a:hover {
+	color: #c10007;
+}
+
+footer a:hover {
+	color: black;
+}
+
+
 .heading {
 	font-family: 'Outfit', sans-serif;
 }
