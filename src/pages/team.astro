@@ -21,9 +21,10 @@ const pioneers = await getSortedPioneers();
 				<PersonCard
 					name={data.title}
 					image={data.image.replace(/^\//, '')}
-					intro={data.intro}
-					href={`pioneers/${id}.html`}
-                    jerseyNum="{data"
+                    jerseyNum={data.jerseyNum}
+                    position={data.position}
+                    year={data.year}
+                    hometown={data.hometown}
 				/>
 			))}
 		</div>
